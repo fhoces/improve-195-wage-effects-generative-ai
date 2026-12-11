@@ -1,0 +1,5 @@
+column,label,ours,se,paper,N,R2
+(2),Parametric IPW,-0.1001,0.0533,-0.116,13008,0.998
+(3),"No IPW, 2022 employment weights",-0.0302,0.0107,-0.021,13008,0.995
+(3b),"No IPW, no weights",-0.0226,0.0078,-0.021,13008,0.974
+(4),No WFH control (baseline weights),-0.0633,0.0371,-0.094,13008,0.993

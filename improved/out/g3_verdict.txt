@@ -1,0 +1,9 @@
+ reading      p10      p90  contrast  in_band  omega_min  omega_max
+  (i)(a) 0.250000 0.644444  0.394444    False   0.113613  65.814434
+  (i)(b) 0.163934 0.644444  0.480510    False   0.114730  79.343340
+ (ii)(a) 0.250000 0.644444  0.394444    False   0.112392 170.549485
+ (ii)(b) 0.163934 0.644444  0.480510    False   0.116131  99.136058
+(iii)(a) 0.250000 0.644444  0.394444    False   0.112308  62.022309
+(iii)(b) 0.163934 0.644444  0.480510    False   0.114004  76.861317
+G3: band 0.601 to 0.614; chosen (i)(a) (weights not pinned)
+WFH baseline moments (2022 employment weights; information only, Table 1: mean 0.022, SD 0.018, max 0.179, min 0.000): mean 0.131, SD 0.093, max 0.320, min 0.004; cells with V1 3215, with V2 3252 of 3252

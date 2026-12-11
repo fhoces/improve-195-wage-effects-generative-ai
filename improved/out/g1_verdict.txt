@@ -1,0 +1,10 @@
+Gate G1 (sample counts, outcome-free), 2026-12-11. Targets (TXT 202-204): 24,736 observations, 3,092 cells, 431 occupations, 37 industries.
+Rule (out/choices.tsv, written before the count table): all four exact, or each within 1 percent. Grid: 16 readings (N1/N2 x S1/S2 x T1/T2 x Y1/Y2), counts in out/g1_counts.csv.
+Closest reading N2_S1_T1 (industries as coded in all eight files, OES aggregate codes dropped, top-coded wages dropped; Y1 and Y2 give identical counts):
+  after balance:                 26,968 obs, 3,371 cells, 464 occupations, 37 industries
+  after the exposure merge:      26,016 obs, 3,252 cells, 438 occupations, 37 industries  (gaps +5.2%, +5.2%, +1.6%, 0)
+  after a WFH Map detailed merge: 25,720 obs, 3,215 cells, 434 occupations, 37 industries (gaps +4.0%, +4.0%, +0.7%, 0)  [stand-in, for information]
+  after a Dingel-Neiman merge (SOC 2010 codes as is): 23,736 obs, 2,967 cells, 415 occupations [for information]
+VERDICT: G1 FAILS (cells and observations 4 to 5 percent above the paper). Stop S3.
+Evidence that the closest reading is near the paper's sample: industries 37 exact (as coded); Table 1 employment max 883,360 and min 30 equal ours (raw cell 37-2011 in 561700, May 2019);
+real wage max 39.499 equal ours and min 2.452 vs 2.453 under T1 with CPIAUCSL May (under T2 the max is 64.6).

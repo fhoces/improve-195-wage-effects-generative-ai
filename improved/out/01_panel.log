@@ -1,0 +1,32 @@
+May 2018: nat4d_M2018_dl.xlsx; detailed rows in NAICS 51-56: 7620; four-digit codes: 42; occupation codes: 686 (only in SOC 2010: 70, only in SOC 2018: 0, in both: 604, in neither (OES aggregates): 12); H_MEDIAN '*': 300, '#': 37 (top code $100.00); TOT_EMP '**': 616
+May 2019: nat4d_M2019_dl.xlsx; detailed rows in NAICS 51-56: 7590; four-digit codes: 42; occupation codes: 675 (only in SOC 2010: 2, only in SOC 2018: 38, in both: 595, in neither (OES aggregates): 40); H_MEDIAN '*': 300, '#': 37 (top code $100.00); TOT_EMP '**': 632
+May 2020: nat4d_M2020_dl.xlsx; detailed rows in NAICS 51-56: 7564; four-digit codes: 42; occupation codes: 670 (only in SOC 2010: 1, only in SOC 2018: 36, in both: 593, in neither (OES aggregates): 40); H_MEDIAN '*': 274, '#': 40 (top code $100.00); TOT_EMP '**': 674
+May 2021: nat4d_M2021_dl.xlsx; detailed rows in NAICS 51-56: 7505; four-digit codes: 42; occupation codes: 688 (only in SOC 2010: 0, only in SOC 2018: 81, in both: 596, in neither (OES aggregates): 11); H_MEDIAN '*': 158, '#': 52 (top code $100.00); TOT_EMP '**': 871
+May 2022: nat4d_M2022_dl.xlsx; detailed rows in NAICS 51-56: 7760; four-digit codes: 42; occupation codes: 709 (only in SOC 2010: 1, only in SOC 2018: 83, in both: 614, in neither (OES aggregates): 11); H_MEDIAN '*': 260, '#': 21 (top code $115.00); TOT_EMP '**': 682
+May 2023: nat4d_M2023_dl.xlsx; detailed rows in NAICS 51-56: 7871; four-digit codes: 42; occupation codes: 708 (only in SOC 2010: 1, only in SOC 2018: 85, in both: 611, in neither (OES aggregates): 11); H_MEDIAN '*': 227, '#': 37 (top code $115.00); TOT_EMP '**': 705
+May 2024: nat4d_M2024_dl.xlsx; detailed rows in NAICS 51-56: 7847; four-digit codes: 42; occupation codes: 710 (only in SOC 2010: 1, only in SOC 2018: 85, in both: 613, in neither (OES aggregates): 11); H_MEDIAN '*': 232, '#': 43 (top code $115.00); TOT_EMP '**': 987
+May 2025: nat4d_M2025_dl.xlsx; detailed rows in NAICS 51-56: 7741; four-digit codes: 42; occupation codes: 707 (only in SOC 2010: 1, only in SOC 2018: 88, in both: 607, in neither (OES aggregates): 11); H_MEDIAN '*': 241, '#': 2 (top code $115.00); TOT_EMP '**': 915
+Four-digit codes in 51-56 present in all eight files as coded: 37
+Codes only in May 2018-2021: 511100, 511200, 515100, 515200, 519100
+Codes only in May 2022-2025: 513100, 513200, 516100, 516200, 519200
+NAICS 2017 to 2022 four-digit map (51-56, changed codes only): 5111 (2017) -> 5131; 5112 (2017) -> 5132; 5152 (2017) -> 5162; 5173 (2017) -> 5171; 5161 (2022) -> 5151; 5178 (2022) -> 5179; 5192 (2022) -> 5191; 5131 (2022) -> DROPPED (sources disagree); 5162 (2022) -> DROPPED (sources disagree); 5171 (2022) -> DROPPED (sources disagree)
+SOC map: 840 2010 codes (42 split into several 2018 codes, kept as the 2010 code); 851 2018 codes assigned, 16 2018 codes dropped (sources disagree)
+    reading  balance_obs  balance_cells  balance_occs  balance_inds  expo_obs  expo_cells  expo_occs  expo_inds  max_rel_gap  exact
+N1_S1_T1_Y1        28136           3517           467            40     27152        3394        441         40     0.097671  False
+N1_S1_T2_Y1        28376           3547           467            40     27392        3424        441         40     0.107374  False
+N2_S1_T1_Y1        26968           3371           464            37     26016        3252        438         37     0.051746  False
+N2_S1_T2_Y1        27184           3398           464            37     26232        3279        438         37     0.060479  False
+N1_S2_T1_Y1        28536           3567           473            40     27152        3394        441         40     0.097671  False
+N1_S2_T2_Y1        28776           3597           473            40     27392        3424        441         40     0.107374  False
+N2_S2_T1_Y1        27344           3418           470            37     26016        3252        438         37     0.051746  False
+N2_S2_T2_Y1        27560           3445           470            37     26232        3279        438         37     0.060479  False
+N1_S1_T1_Y2        28136           3517           467            40     27152        3394        441         40     0.097671  False
+N1_S1_T2_Y2        28376           3547           467            40     27392        3424        441         40     0.107374  False
+N2_S1_T1_Y2        26968           3371           464            37     26016        3252        438         37     0.051746  False
+N2_S1_T2_Y2        27184           3398           464            37     26232        3279        438         37     0.060479  False
+N1_S2_T1_Y2        28536           3567           473            40     27152        3394        441         40     0.097671  False
+N1_S2_T2_Y2        28776           3597           473            40     27392        3424        441         40     0.107374  False
+N2_S2_T1_Y2        27344           3418           470            37     26016        3252        438         37     0.051746  False
+N2_S2_T2_Y2        27560           3445           470            37     26232        3279        438         37     0.060479  False
+N1_S1_T1_Y1: ten largest 2022 occupations (51-56 total employment) not in the sample: 15-1252 Software Developers (1,272,570); 13-1082 Project Management Specialists (452,560); 13-1199 Business Operations Specialists, All Other (402,950); 51-2090 Miscellaneous Assemblers and Fabricators (271,680); 15-1299 Computer Occupations, All Other (239,530); 13-2051 Financial and Investment Analysts (235,230); 11-9199 Managers, All Other (232,570); 15-1253 Software Quality Assurance Analysts and Testers (166,860); 15-2051 Data Scientists (127,520); 13-1020 Buyers and Purchasing Agents (113,230)
+N1_S1_T2_Y1: ten largest 2022 occupations (51-56 total employment) not in the sample: 15-1252 Software Developers (1,272,570); 13-1082 Project Management Specialists (452,560); 13-1199 Business Operations Specialists, All Other (402,950); 51-2090 Miscellaneous Assemblers and Fabricators (271,680); 15-1299 Computer Occupations, All Other (239,530); 13-2051 Financial and Investment Analysts (235,230); 11-9199 Managers, All Other (232,570); 15-1253 Software Quality Assurance Analysts and Testers (166,860); 15-2051 Data Scientists (127,520); 13-1020 Buyers and Purchasing Agents (113,230)

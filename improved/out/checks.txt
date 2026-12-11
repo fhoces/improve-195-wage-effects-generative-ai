@@ -1,0 +1,66 @@
+Checks for row 195, The Wage Effects of Generative AI (ours | paper | verdict). Marks: sample not pinned (cells +5 percent); exposure not pinned (largest moment gap 0.020); weights not pinned (G3); WFH stand-in (WFH Map 3-digit SOC, 2021 to November 2022).
+MAIN OUTPUT, Table 3 column (2), 2025 x AI: -0.0433 (s.e. 0.0593) | -0.083 (s.e. 0.037) | match rule L3 (-0.0797 to -0.0863, same sign): MISS
+Counts: observations 26016 | 24,736; cells 3252 | 3,092; occupations 438 | 431; industries 37 | 37 (gate G1 failed, ruled: go on)
+Pooled observations: 13008 | 12,368
+P10 to P90 contrast, regression weights: 0.394 | 0.601 to 0.614 implied (G3 failed); with 2022 employment only: 0.624
+Percent decline 100[exp(b x contrast) - 1] with our b and our contrast: -1.69 | -4.9
+Percent with our b and the implied contrast 0.6075: -2.60 | -4.9
+Table 3 (1): N 13008 (paper 12368), R2 0.993 (paper 0.987), projections converged in 2 rounds
+Table 3 (2): N 26016 (paper 24736), R2 0.990 (paper 0.982), projections converged in 2 rounds
+Table 3 (3): N 13008 (paper 12368), R2 0.996 (paper 0.994), projections converged in 2 rounds
+Table 3 (4): N 26016 (paper 24736), R2 0.990 (paper 0.988), projections converged in 2 rounds
+Table 3 (every coefficient; column, term, ours, s.e., paper):
+  (1) Post x AI: -0.0560 (0.0328) | -0.078
+  (1) Post x WFH: -0.0447 (0.0481) | -0.437
+  (2) 2018 x AI: 0.1026 (0.0584) | 0.016
+  (2) 2019 x AI: 0.0700 (0.0566) | 0.016
+  (2) 2020 x AI: 0.0511 (0.0640) | -0.004
+  (2) 2021 x AI: -0.0288 (0.0225) | -0.005
+  (2) 2023 x AI: -0.0463 (0.0065) | -0.036
+  (2) 2024 x AI: -0.0785 (0.0393) | -0.114
+  (2) 2025 x AI: -0.0433 (0.0593) | -0.083
+  (2) 2018 x WFH: 0.0771 (0.1096) | 0.508
+  (2) 2019 x WFH: 0.0580 (0.1238) | 0.265
+  (2) 2020 x WFH: -0.0064 (0.0867) | -0.061
+  (2) 2021 x WFH: 0.0688 (0.0650) | -0.272
+  (2) 2023 x WFH: 0.0076 (0.0166) | 0.071
+  (2) 2024 x WFH: -0.0803 (0.0995) | -0.521
+  (2) 2025 x WFH: -0.0613 (0.0397) | -0.86
+  (3) Post x AI: -0.0561 (0.0662) | -0.188
+  (3) Post x WFH: 0.3133 (0.2694) | 1.202
+  (4) 2018 x AI: 0.0859 (0.2099) | 0.142
+  (4) 2019 x AI: 0.0754 (0.1665) | 0.213
+  (4) 2020 x AI: 0.1060 (0.1510) | 0.197
+  (4) 2021 x AI: 0.1952 (0.0825) | 0.23
+  (4) 2023 x AI: -0.0010 (0.0776) | -0.117
+  (4) 2024 x AI: -0.0787 (0.0777) | -0.365
+  (4) 2025 x AI: -0.0886 (0.0618) | -0.081
+  (4) 2018 x WFH: -0.4172 (0.3016) | -1.693
+  (4) 2019 x WFH: -0.2726 (0.2824) | -0.597
+  (4) 2020 x WFH: -0.1520 (0.2485) | 0.415
+  (4) 2021 x WFH: -0.0018 (0.2596) | -0.114
+  (4) 2023 x WFH: 0.0671 (0.2118) | 0.549
+  (4) 2024 x WFH: 0.4628 (0.3635) | 2.353
+  (4) 2025 x WFH: 0.4098 (0.2450) | 0.705
+Table 10 (pooled, Post x AI; ours, s.e. | paper):
+  (2) Parametric IPW: -0.1001 (0.0533), N 13008 | -0.116
+  (3) No IPW, 2022 employment weights: -0.0302 (0.0107), N 13008 | -0.021
+  (3b) No IPW, no weights: -0.0226 (0.0078), N 13008 | -0.021
+  (4) No WFH control (baseline weights): -0.0633 (0.0371), N 13008 | -0.094
+Variants of the main output (reported, never used to pick): see out/diagnostics.csv
+  [baseline] dv_rating_beta r2, WFH Map 3-digit, weights (i)(a): 2025 -0.0433 (0.0593), 2024 -0.0785, pooled -0.0560, N 26016, in band False
+  [weights (L2)] nonparametric X reading ia: 2025 -0.0433 (0.0593), 2024 -0.0785, pooled -0.0560, N 26016, in band False
+  [weights (L2)] nonparametric X reading ib: 2025 -0.0800 (0.0809), 2024 -0.0963, pooled -0.0786, N 26016, in band True
+  [weights (L2)] nonparametric X reading iia: 2025 -0.0531 (0.0665), 2024 -0.0889, pooled -0.0626, N 26016, in band False
+  [weights (L2)] nonparametric X reading iib: 2025 -0.0798 (0.0806), 2024 -0.0967, pooled -0.0789, N 26016, in band True
+  [weights (L2)] nonparametric X reading iiia: 2025 -0.0398 (0.0553), 2024 -0.0731, pooled -0.0529, N 26016, in band False
+  [weights (L2)] nonparametric X reading iiib: 2025 -0.0768 (0.0783), 2024 -0.0937, pooled -0.0766, N 26016, in band False
+  [weights (L2)] parametric, X (i)(a): 2025 -0.1020 (0.0740), 2024 -0.1467, pooled -0.1001, N 26016, in band False
+  [weights (L2)] no IPW, 2022 employment: 2025 -0.0268 (0.0187), 2024 -0.0317, pooled -0.0302, N 26016, in band False
+  [weights (L2)] no IPW, no weights: 2025 -0.0144 (0.0093), 2024 -0.0296, pooled -0.0226, N 26016, in band False
+  [exposure] dv_rating_beta r1: 2025 -0.0439 (0.0615), 2024 -0.0817, pooled -0.0571, N 26016, in band False
+  [exposure] GPT-4 beta recomputed from tasks, r2: 2025 -0.0830 (0.0944), 2024 -0.1271, pooled -0.0871, N 26016, in band True
+  [exposure] GPT-4 beta recomputed from tasks, r1: 2025 -0.0673 (0.0828), 2024 -0.1106, pooled -0.0751, N 26016, in band False
+  [WFH] V1 WFH Map detailed 2017-2019 (cells without a value dropped): 2025 -0.0627 (0.0810), 2024 -0.0961, pooled -0.0701, N 25720, in band False
+  [WFH] V2 Dingel-Neiman teleworkable: 2025 -0.0626 (0.0615), 2024 -0.0898, pooled -0.0655, N 26016, in band False
+  [WFH] V3 no WFH (regression and weight model): 2025 -0.0840 (0.0911), 2024 -0.1125, pooled -0.0827, N 26016, in band True

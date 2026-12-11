@@ -1,0 +1,6 @@
+MADE UP, FOR EXECUTION ONLY: every test below runs on made-up or hand-built inputs.
+passed: estimator returns the planted coefficients to 1e-8 (made-up panel, no noise)
+passed: estimator with weights varying within cells returns the planted coefficients to 1e-8
+passed: SOC rule A1 on hand-built pairs (1:1, many to one, one to many, a 2018 code with disagreeing sources dropped)
+passed: NAICS four-digit directional rule on hand-built pairs (5162 dropped: sources disagree)
+passed: weighted percentile on hand-built values
