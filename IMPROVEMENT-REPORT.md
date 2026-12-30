@@ -5,8 +5,8 @@
 | Study | The Wage Effects of Generative AI |
 | Authors | José Azar, Mireia Giné and Javier Sanz-Espín, 2026 |
 | Version used | Version of August 21, 2026 |
-| Census score before | 3 of 7: method described in detail, no code or data published |
-| Census score after | 5 of 7: the chain runs from public raw data to the main output and does not match it (-0.043 against -0.083); marks "our code", "sample not pinned", "exposure not pinned", "weights not pinned", "work-from-home stand-in" |
+| Census score before | 2 of 6: method described in detail, no code or data published |
+| Census score after | 4 of 6: the chain runs from public raw data to the main output and does not match it (-0.043 against -0.083); marks "our code", "sample not pinned", "exposure not pinned", "weights not pinned", "work-from-home stand-in" |
 | Date | 11 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 8.91 dollars at list prices: 3.91 for the search and plan, 5.00 for the code and checks |
@@ -16,7 +16,7 @@ The paper finds that moving from the 10th to the 90th percentile of exposure to 
 wage decline in occupation by industry cells of the BLS OEWS. Its main estimate is the 2025 coefficient on AI exposure in
 Table 3, column (2): -0.083 (standard error 0.037). The authors published no code or data. This repository adds code for
 the whole OEWS chain, run on the public files. It gives -0.043 (standard error 0.059), outside the match band of
--0.0797 to -0.0863. The study moves from 3 to 5 of 7: the chain runs and does not match.
+-0.0797 to -0.0863. The study moves from 2 to 4 of 6: the chain runs and does not match.
 
 ## 2. What the authors published
 The paper only. See `original/README.md`.
